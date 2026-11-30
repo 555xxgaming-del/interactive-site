@@ -1,7 +1,5 @@
 {
   "seenHashes": [
-    "b36956c706f79c279f5a047ebe63d8f4eb6b466f",
-    "ec11c842dbcd746502cd0bfcce8351f57ab35683",
     "1a0e0cfbc0ef951ed655234e382af122128f4918",
     "32dddf8bbb4523435bcfeb16222d438b5f635196",
     "62b69fb431e5d3762b28998140b946681bed16bc",
@@ -2999,18 +2997,20 @@
     "18b42299963e386f6b300cc2aa7efbc774d375bc",
     "037f3aa696b4ac6a870a89e1f74a4f757f07de71",
     "0876030e39569e1d5a422318d02e4b0c3ae52d53",
-    "b772830a251e6b3c020dec41eb96272755a16c45"
+    "b772830a251e6b3c020dec41eb96272755a16c45",
+    "ee7582360efe2bc10f1520cc24e3861b8bdad3b0",
+    "9f7c225b08e4569e83edc744dbe734d4eb1d9f7a"
   ],
   "lastTraction": {
-    "energy": 16.19,
-    "geopolitics": 4.98,
-    "shipping": 3.54,
-    "oil": 3.32,
-    "energy finance": 2.19,
-    "sanctions": 1.7,
-    "natural gas": 1.66,
-    "LNG": 0.83
+    "energy": 21.82,
+    "shipping": 12.01,
+    "oil": 10.95,
+    "geopolitics": 7.17,
+    "LNG": 5.59,
+    "natural gas": 3.55,
+    "sanctions": 3.32,
+    "energy finance": 2.49
   },
-  "lastTopSignature": "{\"items\":[{\"h\":\"18b42299963e386f6b300cc2aa7efbc774d375bc\",\"s\":1.35},{\"h\":\"03bc512a80de5779ccf3187623170e203e278eb4\",\"s\":1.29},{\"h\":\"0a55982777c32354dc91caec40ab26894dc0bf2e\",\"s\":1.175},{\"h\":\"f504ee8b2957cb386acadf66ba05ca7c53542284\",\"s\":1.075},{\"h\":\"28dfc1809684f51282528fa9f01049bb58ab98ed\",\"s\":1.075},{\"h\":\"7029127d206963e1866b96985f96f1bf3ec0faad\",\"s\":1.075},{\"h\":\"46fea2f3fc4c121387cb446bb255410e56007835\",\"s\":1.075},{\"h\":\"0876030e39569e1d5a422318d02e4b0c3ae52d53\",\"s\":1.075}],\"trends\":[{\"k\":\"energy\",\"t\":16.19,\"d\":-10.99},{\"k\":\"geopolitics\",\"t\":4.98,\"d\":0},{\"k\":\"shipping\",\"t\":3.54,\"d\":0},{\"k\":\"oil\",\"t\":3.32,\"d\":-0.53},{\"k\":\"energy finance\",\"t\":2.19,\"d\":0},{\"k\":\"sanctions\",\"t\":1.7,\"d\":0},{\"k\":\"natural gas\",\"t\":1.66,\"d\":0},{\"k\":\"LNG\",\"t\":0.83,\"d\":-0.53}]}",
-  "updatedAt": "2026-11-30T02:50:08.915Z"
+  "lastTopSignature": "{\"items\":[{\"h\":\"ee7582360efe2bc10f1520cc24e3861b8bdad3b0\",\"s\":1.35},{\"h\":\"9f7c225b08e4569e83edc744dbe734d4eb1d9f7a\",\"s\":0.5},{\"h\":\"7e6ee04555453f9fe82d92731e9522387349a31a\",\"s\":1.575},{\"h\":\"873a78fc23c1bbf8e56ce4614277e7e5498b1df4\",\"s\":1.575},{\"h\":\"778e276d4651849aedd25c6e7a9cdf0459db5e95\",\"s\":1.575},{\"h\":\"e613f061f1d2a3ffdca603a653c21cd056a63735\",\"s\":1.575},{\"h\":\"40a08ba4ea0ccdee8e17774debd58647094a1c36\",\"s\":1.3975},{\"h\":\"6b87be9a4069f977c4339547c8a05d70f35d2c77\",\"s\":1.1825}],\"trends\":[{\"k\":\"energy\",\"t\":21.82,\"d\":5.63},{\"k\":\"shipping\",\"t\":12.01,\"d\":8.47},{\"k\":\"oil\",\"t\":10.95,\"d\":7.63},{\"k\":\"geopolitics\",\"t\":7.17,\"d\":2.19},{\"k\":\"LNG\",\"t\":5.59,\"d\":4.76},{\"k\":\"natural gas\",\"t\":3.55,\"d\":1.89},{\"k\":\"sanctions\",\"t\":3.32,\"d\":1.62},{\"k\":\"energy finance\",\"t\":2.49,\"d\":0.3}]}",
+  "updatedAt": "2026-11-30T08:13:43.635Z"
 }
