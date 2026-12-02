@@ -1,13 +1,13 @@
 {
-  "mode": "enrich",
-  "generatedAt": "2026-12-02T15:04:37.828Z",
-  "durationMs": 437,
-  "totalParsed": 54,
-  "emitted": 40,
-  "clusteredFrom": 54,
+  "mode": "fast",
+  "generatedAt": "2026-12-02T17:11:58.138Z",
+  "durationMs": 895,
+  "totalParsed": 100,
+  "emitted": 24,
+  "clusteredFrom": 100,
   "dedupDropped": 0,
-  "staleDropped": 48,
-  "freshnessRatio": 0.741,
+  "staleDropped": 95,
+  "freshnessRatio": 0.24,
   "suggestedNextCrawlMinutes": 20,
   "changed": true
 }
