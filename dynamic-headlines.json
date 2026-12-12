@@ -1,6 +1,6 @@
 {
-  "mode": "enrich",
-  "generatedAt": "2026-12-12T14:44:41.859Z",
+  "mode": "fast",
+  "generatedAt": "2026-12-12T23:52:40.636Z",
   "keywords": [
     "energy",
     "oil",
@@ -12,28 +12,43 @@
     "sanctions",
     "shipping"
   ],
-  "count": 40,
+  "count": 24,
   "items": [
     {
       "id": 1,
-      "title": "Iran's Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNW5vUXp6ZjVDUWhwdGREX3lBZlhhOHMwMjlCb0htclc4dTdMdkZrUkxvdWtoMlFENGVpSVlUd2NmRUFMN2dobU40dElzbThOYzRZUmJETkk3NU5uTkVPNm0xTzhzVkZWQmtLSTFUZlRSWlZ0M196cHRDUWdfcWl2UW5SdVVYVE5tMzBjb3dYdTNvR0RQamFoa9IBngFBVV95cUxPQ0lwZmVGT0RUeEl2amdnRC1rdVNqaFJrS01neXBnNDZPd3RxQUo3ckxBcFVSSkIwZmhvQ3M2Ml9JR3NQdzB2eVc1TThRN29VZ25sTm9pYmV1QXg0VGhfcmJCWnFMSWwtbnRQWThKYUhsd3hQempIc09ZR2lOREJRb2JPMXk0NWpEWmlLSFp3cGM5NVEwV0wxV1YzQ280UQ",
-      "pubDate": "Fri, 11 Dec 2026 16:00:11 GMT",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "score": 1.35,
+      "title": "War-hit Iran battles worsening energy crisis as winter cold grips the country",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1BXT0JFSzhzazNZbWF3aFZ4OFA5RjNJa280Q1Vyb1J5WmkxT0ZoWjZBTGhtUXU1dG9aSWM2TG9YdllCdkc2NExUZVhCMWtMMGNQNFlIWmY2LUt2VFUyVHc4S3I1QnpuaFEyMWRjUmYxTDdFZkJzZ1lsYzh0R1g5ekEwNzJyRkdpWWtEMldvNGRTSXlpZHN1TG52TUJMUVQ5bW82bXJ6dXJaVkxldTN6VVpVNk5yTUlqdkp1WjNn0gHQAUFVX3lxTE1CbkpEbmotZS15UUVBMmI4R1FtSjJUckg0aTMzeXN1SlExbUVTRW54ZDhvWk41djM2VndqVUxVallMa3JPa0kzQ1plM0l1VmpvSFo5eEJVSDJhemQ0ZjByeDk5NGw3b0VnZXJIa2dnVkRhdnJQN2c0OUNDcFo2ZWVRcjdGOHhGdy01MHAxSXd5NmhSRGNYZ3o3c3kyVkFlQWNVXzdPNlN3eGJqSzFaQXFOV2JtdlpsVFRleW5wNFY5dGxnREpYTUJLRWx3SzNfWXM",
+      "pubDate": "Sat, 12 Dec 2026 18:36:45 GMT",
+      "source": "Gulf News",
+      "score": 1,
       "clusterSize": 1,
       "sourceCount": 1,
       "clusterSources": [
-        "Crude Oil Prices Today | OilPrice.com"
+        "Gulf News"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "f7665d0c89e6dc2ad9a5aa27631e139f2e307623"
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
+      "hash": "0335d03b3be506a1fc9c6676f78321f7219a3d62"
     },
     {
       "id": 2,
-      "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB",
-      "pubDate": "Fri, 11 Dec 2026 15:36:06 GMT",
+      "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnFRWlFTeXZrMExmd2xmc185MFVzSk5QU1N6UjdpZE9XNGRrTnZJTGh3Y3Q1NV9kV3ViUjV5Q2xOaW96SE1WbTcxUTB5bGI5My1nU0FDbGNYTzZSbVY5VFNLc1A5QXhqRDFyams0UURoczNSUlZCdE4yUjFPVnBOdTVXUjNrRWJBbXFFc210TmcwT3R2NkE2ZUdYSXczcExQTjJPN2pjMmF5Y3JvZ08zZ01tM0IwMy1LR3fSAb8BQVVfeXFMTkR2WGNLMWluSTRXTlZSLWgwWTRmbm5tdEtpQzQ4Z1R1eDFFdExCUUhpTTR0dmswMjlaVE8wVFhwT1NNTVp6OUxqQlBjMzRmY0xLVkFVYzRpWDZwdi00aURrR0VMR1E2ZmZrWDdseUdYSlNQbnR3UlRYenVQYUdVeEhqX28zNHJtS2RvTjZLdGc4TW9MWnQwSVMxbHZGZ0FROXlFR3g2UFV3UHJmZmZFaTZzbVZTNUd2dEN4V085SUE",
+      "pubDate": "Sat, 12 Dec 2026 13:30:04 GMT",
+      "source": "Al Jazeera",
+      "score": 0.85,
+      "clusterSize": 1,
+      "sourceCount": 1,
+      "clusterSources": [
+        "Al Jazeera"
+      ],
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
+      "hash": "0eb114c8365c8a0e52e88c6c57cbadde38844c34"
+    },
+    {
+      "id": 3,
+      "title": "Acadia Energy And 2 Renewable Energy Stocks To Watch",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjdCWm9DLUJkd1RyeG1XandQTExLNTRzekw3VG1zWGM5ckw5S1lxYmxPYk9VOFVqU0lzZy1vczk0SDVTZVFCVzRSVElRNjJsSlFDSHdvamVzLXBxQTJQR3RyOVBLdVpiWEl1Q1RaeGxfV3AxTl94U1gzSk5pUTdsT3ViWTREVi1rWDMxTmQ2VXZIVWs",
+      "pubDate": "Sat, 12 Dec 2026 13:09:28 GMT",
       "source": "Yahoo Finance",
       "score": 0.85,
       "clusterSize": 1,
@@ -41,26 +56,26 @@
       "clusterSources": [
         "Yahoo Finance"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "9cb65afdca20cd335f41a2c023a56eb6f0d4ec6d"
-    },
-    {
-      "id": 3,
-      "title": "Can Alliant Energy's Diversified Generation Portfolio Support Growth?",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUUVOUlMwdVNPZjdqcUFqWEZYTGlWX0JGdGFLRU5jcmQwVThRbVJ3REkzX0NSTXYzZmo4UFZUOThGdUU5dFdUS0lZSWlOWjQ5Mlg1TUluZkVZNTE3Y0kzZ1djNFNWSlJJMlBVQ09UbFB1dDZKX1k4WFdaOTVQb05iVkpNZGJDSFI2RDZWMHpvcmsyVlNtRVdLcmVILUI4NnpFX1pkWW5XZlg",
-      "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "source": "Yahoo Finance",
-      "score": 0.575,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Yahoo Finance"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "2baa281c4305caedda79a8e93a516c0408f39735"
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
+      "hash": "f3cf35b1655de0de71ee1b36a04a532ba17324d7"
     },
     {
       "id": 4,
+      "title": "Iran declares Saturday a public holiday to save 20pc energy to get through winter",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3lkOE9HX3FmRFdJTjZFRzNaQi1MWXNPbzhWcHRKd1FZSUZ3aldhaTBJWkNLZHVqcW4zODB2NVVqTmEtcHRpeXpkSHhnYThKNm1sUUVKTk5VUU5UalJBNUhqdHZpaUcwb3lxT3lyTnJtMTBiS1FrNXl4aHk4dnZ1NTlYODh0cEdqSG54aE5YZm9mTVlGTDJfdzVxM2hZR1pBTGFabWV1UXhZX3B2U0dSa2VTdmkwTExrUFMyM2tvQXZUSE9nQnJkcTZUQ2w3NDdmMFHSAdcBQVVfeXFMT1MxSW03QUFnNDJEM2tFcmcwTnpsWjRQaHZramc5VmdVWUVXUWJJNFI3THJZVjBkWnNGaWszS09femhUdVNSN3dlczU0ZHc0RHB6TlplRWxpUS16LUhqYmp1MVkwZXd5RFZQSkMwQmtfZVdhWGtHR2REQ1QwQ2xnZU9Fdzk0Q1lIdzBqSmxQUzRYcVZjQjZlSUVNYkZWdkp3N204QW45ZC00TUZkNFotQ28zVlpGSFdyQ0U0WUlIWmQwMzFPUy0xemRNSUZRN0Z3WndUOG1NUFk",
+      "pubDate": "Sat, 12 Dec 2026 14:01:09 GMT",
+      "source": "Malay Mail",
+      "score": 0.85,
+      "clusterSize": 1,
+      "sourceCount": 1,
+      "clusterSources": [
+        "Malay Mail"
+      ],
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
+      "hash": "094a4fdfe538cab7c494096b75a8e9107665f17e"
+    },
+    {
+      "id": 5,
       "title": "Extreme Weather Risks to International Oil and Natural Gas Shipping - IEA",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1FrdS1MUjN5cWdWbEl4aXQydmFBMnVPbGRLSXNhZkl3cVZ4TWZDaEtqdHAxLXNqaTJyb0JvbGVweEJZcFU5Wi1tQ1FFNVR3OGJpWnNDUW04c0s4TnpKeHJ5M2VHQk1Bc05PQzU1MjBQTGhLcHA4cUNNR1ZGVl8xdHUzd0F6am53M1hfazlrZmU0eEtzLWwwNjZ3NA",
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
@@ -71,11 +86,11 @@
       "clusterSources": [
         "IEA - International Energy Agency"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "7e6ee04555453f9fe82d92731e9522387349a31a"
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "Extreme weather poses growing risks to global oil and natural gas shipping, new IEA report finds - IEA",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzEyaDRXMTFMbnlVbjRuODlwSndsb01TWWRZV2F3b0ZzeWZrejlqYThKZjdBNUVNcURXdk1RV0xiNlRMbUxVbHhsN2RicmhEYzFnTWFkS3NyalY4UTlUU1QyS1k1OUNXNmlTX1FOdEFvX191X0pQOUxQVGlJclFmM295VVAwWWNGZG9sbWNIbnFWYjdTMFF6VFJncWJwWFh6MktUZW16X0ZMaU9hOEs1Ymp3S3Y1TXlIS2E2cA",
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
@@ -86,11 +101,11 @@
       "clusterSources": [
         "IEA - International Energy Agency"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "873a78fc23c1bbf8e56ce4614277e7e5498b1df4"
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "Executive summary - Extreme Weather Risks to International Oil and Natural Gas Shipping - IEA",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXgzSFQwRWdHTFBHRjJEZDNXcC1SRlYyci1EM1AyVGhwTTdoSTFFMzA0THAtNjVnZ0tLOEt2aHJWbTBmN3A3bVl1cGZFUWtqQWtGaDNzVGVqX1lOX3R6NTVtWFhHcE9TQVo3a0h4WnNLeEVublZQai1yeURJcElhTUlBeDZDWE03d3F0UVhodUQ0QlpkV2V3ZlFxekFndm1QV1BRLXVfT0lsQ2s1UHYzVmFVVQ",
       "pubDate": "Wed, 18 Nov 2026 11:22:20 GMT",
@@ -101,23 +116,8 @@
       "clusterSources": [
         "IEA - International Energy Agency"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "e613f061f1d2a3ffdca603a653c21cd056a63735"
-    },
-    {
-      "id": 7,
-      "title": "COSCO Shipping Energy Transportation to Order LNG Dual-Fuel Ethylene Carrier",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRl9fTmxibnFLeWFMdFkxN3Rqd25XRmIzN0taN2cwTVRhejdJZnp4SkxBYXVaN0xEdnNacXlvNG1rNEZ4WDJiWTZSem9rWWVzSE9jWERFN1BYYThRcU5PM1drVm40cjFVa295YUE1Ym9Lczdia2lkTWVWYjlEd2RBczhBTm5DNk9UNHlqd2txYlg3QVA2UnVLWi16RUdWZWEzQm5RcmJaTzZOR2pWdk9OVFV4WEdUQ1VuX2xz",
-      "pubDate": "Tue, 03 Nov 2026 10:19:31 GMT",
-      "source": "Ship & Bunker",
-      "score": 1.575,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Ship & Bunker"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "aa27c49145138dfb80867f40f1b13e7e7372770c"
     },
     {
       "id": 8,
@@ -131,7 +131,7 @@
       "clusterSources": [
         "BBC"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "b40c8f6da8c77f0a1322d64ebd18d5d35b3fe835"
     },
     {
@@ -146,11 +146,26 @@
       "clusterSources": [
         "CNBC"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "6b87be9a4069f977c4339547c8a05d70f35d2c77"
     },
     {
       "id": 10,
+      "title": "Iran's Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNW5vUXp6ZjVDUWhwdGREX3lBZlhhOHMwMjlCb0htclc4dTdMdkZrUkxvdWtoMlFENGVpSVlUd2NmRUFMN2dobU40dElzbThOYzRZUmJETkk3NU5uTkVPNm0xTzhzVkZWQmtLSTFUZlRSWlZ0M196cHRDUWdfcWl2UW5SdVVYVE5tMzBjb3dYdTNvR0RQamFoa9IBngFBVV95cUxPQ0lwZmVGT0RUeEl2amdnRC1rdVNqaFJrS01neXBnNDZPd3RxQUo3ckxBcFVSSkIwZmhvQ3M2Ml9JR3NQdzB2eVc1TThRN29VZ25sTm9pYmV1QXg0VGhfcmJCWnFMSWwtbnRQWThKYUhsd3hQempIc09ZR2lOREJRb2JPMXk0NWpEWmlLSFp3cGM5NVEwV0wxV1YzQ280UQ",
+      "pubDate": "Fri, 11 Dec 2026 16:00:11 GMT",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "score": 1.175,
+      "clusterSize": 1,
+      "sourceCount": 1,
+      "clusterSources": [
+        "Crude Oil Prices Today | OilPrice.com"
+      ],
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
+      "hash": "f7665d0c89e6dc2ad9a5aa27631e139f2e307623"
+    },
+    {
+      "id": 11,
       "title": "Geopolitics - Shaping the Energy Markets",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iUkhFN2hhS1hfMUItaHgwTUZCYzFCSXZGNzIyOEdhakRDeXI2azZObzhvVWF4dno5c096YmFnVzZ1amRLLXRiX1Vvcy1KQjFkU1RmYzRQTHlzcWNMaEltbnc3dlJQd1d6QzUtYm13ZFY",
       "pubDate": "Tue, 08 Dec 2026 12:14:59 GMT",
@@ -161,11 +176,11 @@
       "clusterSources": [
         "International Gas Union"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "4b09388cd57e3132b7e8f7a1947b9b294dda4aa3"
     },
     {
-      "id": 11,
+      "id": 12,
       "title": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw",
       "pubDate": "Wed, 09 Dec 2026 12:16:00 GMT",
@@ -176,11 +191,11 @@
       "clusterSources": [
         "CBS News"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "fa8fb2e7c15f8aeb40b6d2ae8039e31de983f9f1"
     },
     {
-      "id": 12,
+      "id": 13,
       "title": "Geopolitics Energy Transition: Climate & Security Nexus",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHZoaVg1QmZXQ0VZcEp4d0RZLW1LU2h1Skxob044RU1POUpPY080MG5ydnFoVFdLVF90LVdFeFJ0MlhNNFZEaHVTUUVucmhScV92QUUxVUd4Ukd1cjI1QVdrVExqdFF1VENoMktZODRNSVpOQm9qVGtEMUstV1oxVkJoY25VY2tzR2FLcGdHMHZqejZVT3duSDhkLXFWeEh2WWtXTHFGSWQ",
       "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
@@ -191,11 +206,11 @@
       "clusterSources": [
         "World Economic Forum"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "15a44940301b77f9eefb084b88f88ad89afbaa82"
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "Monica Messick Named Energy Finance Leader of the Year by D CEO",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94QXM3SWxhZ1l2RkF1bjlwOExnNU9tSlBLeFBjRTRJZ2NtSVZFUDJTUzhQOEltRXZZUWVnSjk5cElHeENwUExDNnRVMlZ6VnA0SHJERFZGdVlpWllPYkh4d1Y4U1BSbzJRRG1qSWZZZHk3dw",
       "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
@@ -206,11 +221,11 @@
       "clusterSources": [
         "Jackson Walker LLP"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "b545c4a6c602361c25091ceae6f5a18fb1502b06"
     },
     {
-      "id": 14,
+      "id": 15,
       "title": "US sanctions bill targets Russian energy but gives Trump broad discretion",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOERXc3N2X2RObWN3eHRfbE16WmJaZ1REaG9zM2RidnBGZFRLWkNrakNYUFNCRUFFNnpxekxWUmRmdktXNnU0c3RlMXJ1VVgxMGpNNk5CWXo0U19zU2FxaDBRRDJWYjhlemZfUGVSWDNZajZhbUFmdzU3aGppTDFCaEZETnE2SnE1V3RYOGhYTjNxQnZZSlQzWUxSQjFfNG1KcjE3dHItUElES21pS0g1bGpHejh4eEhEX3JTYXljbWRtZE9DTlI3cmpadHpXOVlB",
       "pubDate": "Fri, 18 Sep 2026 07:00:00 GMT",
@@ -221,11 +236,11 @@
       "clusterSources": [
         "Oil & Gas Journal"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "46f3fda53988ed303907bf5e5ebccb83e6448a58"
     },
     {
-      "id": 15,
+      "id": 16,
       "title": "Global Institute Dialogues: Jason Bordoff on the Geopolitics of Energy",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzQ1RXBUSGM3Zk9nOVdIYkdzWERqY2xtWnBNU1B1dU1oQkhHc0tpWjNkMDI2Z294SXlQTUZnel9rNkRkMUYyTGkyeUY1cC1XSEZ5VnVYNHg4b1lHRHFNNGp0X1BKODBFOWdSOEJCYWxxNFZhclBGdE5iTFpsM1pnckwxVlZQWE5BUGZDUmZXS0RQcWZybmZDckFCQnl1al8tMXRRLTFtSnJ1bm1TamxpMk1LMVdGUDJUMW5IZEJvWQ",
       "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
@@ -236,11 +251,11 @@
       "clusterSources": [
         "Goldman Sachs"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "196a7c104ac6837829e481d6a972b606a45ddba4"
     },
     {
-      "id": 16,
+      "id": 17,
       "title": "Shipping container–sized system could offer power plants an energy-efficient approach to carbon capture",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1VDZlIzczNGbzdVTEUxcWx3Y2VrM3NUX3NhZnBBOHZzSW1vZDV1UFZVejlZUmcyQ0NYM0o2MjBwdDN4Zzk5UXVHeHpOR2NBU0FoOXNZZlVZa3RRVk9BVm45RDNadXotR0FfaE03VUl0ZU5iOXRIb0R4SEkyazdjSmFSRGo3blhyZVJzN0tieFM",
       "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
@@ -251,11 +266,11 @@
       "clusterSources": [
         "Tech Xplore"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "771884a7de9477708f9fd43f9df07946c4f203b5"
     },
     {
-      "id": 17,
+      "id": 18,
       "title": "IAEA Launches ATLAS as Countries Explore Nuclear Power for Shipping and Offshore Energy",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkFxQ0tKejgtSkszMlpJSjQwRnFHUGpUUUk5d1YtQnpjMWFHOTk0eHQ1dWJ1LW1LcG4yb0wwYUtVM3VjTWdfQVFUcXpkUXRubUJOUGtjU05haW4wcnhBSXJKc1dqb2FVWkJJdmpfZTdsaDF1TjhKaEd3ZmU2dl9iVUpseFFlemtWRG85cm1DQzFjRnU2R05wSV8yY1RmNmRLa053RkdpUWRRdDJudDdLdjVwSnBaOWItX0lqWExzOHFzbTVuN1NyRG5ZVGE",
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
@@ -266,11 +281,11 @@
       "clusterSources": [
         "International Atomic Energy Agency"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "0079b4e2d12db67659dafda4982668419c02bf89"
     },
     {
-      "id": 18,
+      "id": 19,
       "title": "Solar securitization: An innovation in renewable energy finance",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVBGMnc3bFRGRlREN05Vb0xZSlFYaDVhX1M5Q244SVVtUkttMjNhM3REcGR1cWxtVmx5c2xQWkVocTJHQlU4ZWNDRm5pZzdsNHJPLS03OXFpRXVZRVNudlNZNko2cGdpb3JJWGkzSlpyTUt6b20wb09LYmRQTGVtZGtSTlFlOFBSbjRsTGk2eUpleG12akRJMXZmMTdfalNxT2xfempvNDRFc2ZVVWc",
       "pubDate": "Tue, 29 Sep 2026 01:08:53 GMT",
@@ -281,23 +296,8 @@
       "clusterSources": [
         "MIT Energy Initiative"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "156711c6957936a0f572ab330876769fe39c5d41"
-    },
-    {
-      "id": 19,
-      "title": "LS Power to Acquire Six Natural Gas Power Generation Assets from NRG Energy",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQek1VZWZBOWNwbG15Xy1VR0p3dDd1clAwYUZUWHd6Ry0wNzBwbmxoaHZzZ2djTWQ2QjA4VGRObFhVc3MxUUxkSXIzNzFrRjJiSjhkZnpScXF4bmNFR2l5XzNRMGIxNmhPOENnemREQUI5T1BIQ3g4bGJ0RVZ0ekdnOFV6d2JQV3lXSnFuODV3",
-      "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "source": "Yahoo Finance",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Yahoo Finance"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "4b51608e37806c3fbd0c056cb977785467554bc1"
     },
     {
       "id": 20,
@@ -311,7 +311,7 @@
       "clusterSources": [
         "Energy Connects"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "6c532de965916a160ac9339a60c3e237ad099081"
     },
     {
@@ -326,7 +326,7 @@
       "clusterSources": [
         "Baker Institute"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "f504ee8b2957cb386acadf66ba05ca7c53542284"
     },
     {
@@ -341,7 +341,7 @@
       "clusterSources": [
         "Energy Connects"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "e284050234284cbc098c95bd5c460da4223f83af"
     },
     {
@@ -356,26 +356,11 @@
       "clusterSources": [
         "Energy Connects"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "56f00473a8db34831a7514b3de38aa814584ec22"
     },
     {
       "id": 24,
-      "title": "Fewer barrels, dirtier barrels: The hidden environmental cost of US sanctions on Venezuela’s oil",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamxSQ056QWVzRFBQVzdSVFpGUHdqTG5nRm1rcHc0MWVJUnpvYi00ajFuWXpLamhHbzdxS0o2RDR0U0Jod0g1T3N1aWpjQ0lzODZJcGVMSHEtRnpldHBxUEJfMUxqb2MwTS1qSnZ5c0NYWi1SaUZnang4ZTVjcUFTMGE0XzJ5RGdoSTlUV3lpZ2o0UGgzZ0hHVnpaV3d6YV93Q185MUQ2ODRjMElWVXNOelBn",
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "source": "VoxDev",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "VoxDev"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "3d6bd70079092b41d06980da20510ce439283490"
-    },
-    {
-      "id": 25,
       "title": "The Power of Energy: The Geopolitics of the Energy Transition - E",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xa2JWMzJMbDBlcUstRWFsRUZrSXpzYUhrcS11SEdqcElMWmdZNDBGa3NoN3BuNGllTUllYmFCcHNFTlJDdnp2VkxRWDI0Yjl5SlBpdUNydllhZ1pfSklFQzdnQ0pfOGhtUUE",
       "pubDate": "Sat, 22 Aug 2026 07:00:00 GMT",
@@ -386,299 +371,74 @@
       "clusterSources": [
         "E-International Relations"
       ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
+      "fetchedAt": "2026-12-12T23:52:40.636Z",
       "hash": "31f1c803ed321539199307461261de98470a0ca0"
-    },
-    {
-      "id": 26,
-      "title": "Asian LNG Prices Surge Past $30 as Middle East Shipping Risks Escalate",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY3RYQW9DS1prYXgxOXA1Y2Vld2xsbFpRNXZTUFh3cnQ2Z3JxYlRkaFlRQm5ReXR1emtUSnFVb2wxMWlnNFRITlVjQnFMVUhIcndPRTRENmc4am1sUDM1VGU2Z3NQVmo1ZlRVMm9PVlcwUXFJQVhEWXRpWi1QS2liSy1SRXc0SHlLWnd6V3FmNU84d0E0WUxlemVKMlJHbjFQaUx3RVBhc2NoXy1jTkRzLWVWdTM0bHFHRHlPdGZ1akw3dnPSAcgBQVVfeXFMTnE3dGg3Y0JDMVRRanV5TWtjVUNOTG4weGprVkZoOHJyUktQTFAyN0ZPUEp6bzFmanVjV2FaM2NTNy0zMkRPMnVHVnNUVnVYT3pBTktOc00ySGVQVXFERFd5NkNOR2RpNTBHWU5nWmlJMUZmTXVyMllIOFdnYzgyRktxeUJEeVpVdGc3YVlHT3cyd0NhTlppZFZtRUM3bXh1akFhQnhCNVdOeDk1MWRHRHZPLTg1d1p6b3g2TGJETWozSUNyZ29EVGc",
-      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Crude Oil Prices Today | OilPrice.com"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "8d4fbcd20b87f1934e63eea72623c15191821835"
-    },
-    {
-      "id": 27,
-      "title": "Turning to Azerbaijani gas and US LNG, Turkey seeks to break its reliance on Russian energy",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEp1MUNHZF9SbEY3enlxVzZGZkw2VHpGNHNEeGtaUEtraE1BTlEyMTJGbEZBcnNPNXhpYkNoaFc1eDc4VmtiVGVOdmRSOHRuR01qVjV6MnBuLVBpV0dkc3RnZUdwQWFQNW5KNVNuc0ROME9QRXIxakN3aExkZnE0UnduU0ZEX1RIR2VQZmstUkJsSm80MjRqeUZPZm5jWU0",
-      "pubDate": "Fri, 24 Jul 2026 07:00:00 GMT",
-      "source": "Atlantic Council",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Atlantic Council"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "ed7687b19c4720405b98208d08130132ad17b6e9"
-    },
-    {
-      "id": 28,
-      "title": "Clean energy finance passes fossil fuels for the first time, but little reaches low-income countries",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVkhGNmp1dlctTS03X2FJSFdqdUtFRk1qa3k2VEkxU3JnbmdoYWFRdThLTnkxM3ZJOWRRaXRkVWJBekxGX0ZzNFdqdlN3QktyeThmWnE2MG9JQ3pKZzUyNzYzODEyZkFoYUdLblBadmtvRTdYUEdhbngtWkcwVVJPOFp2VVp2N3NUcnJaak10UG5XdGJwZlBvakxXOTY2RmFVQ1NJdmt3WDJ6alpPTXVmdnRhZ004ek5qcDQ2RXZvc0tkWU9OSVFPUDJXV25jUjJBTmhpMTVQLVl4dw",
-      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "NationofChange",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "NationofChange"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "fbbe8ac7dfaeceaf97993917df6246cb5bb8a1b8"
-    },
-    {
-      "id": 29,
-      "title": "Major oil companies reap massive profits as U.S. and Iran fighting drives energy prices higher",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVUF4bGZ3NW1SaWFZS1IwMHR6b0hnZTZUeVN6S1dqN21TdlNLVXJHaG5KQXhGRTB4UF81bW85RC03OU5ZTEVwZC1jaGFmVGVQSkZYWTVydXVMUUtZR2VIc0pTRHEtT3lLVFgxRjFsMURHdE5IUVdRYjVJT1FfbGJxamVlUjNNZ3dYNXBEcGd4RUNSZVduMElJanpEMWRwTHpobkhUOUhrTldhclR2WFpsc2tWVktxd3cwVjVPLTJ4cy1jZnE5UEcxbFBB",
-      "pubDate": "Fri, 31 Jul 2026 07:00:00 GMT",
-      "source": "PBS",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "PBS"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "9d88bd22fdb3e69f176f23254d6b96b898773ea2"
-    },
-    {
-      "id": 30,
-      "title": "Rystad Energy and OceanScore bring FuelEU Maritime pooling prices into clean shipping research",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JMHBsWDZPUVFPMUF0Snl6Sm9OT1plR2Q0ZzZraXBjVDY1dF9reDJsTmFYeldiSmZybERKajRrZy1vRDR4MjBDRmllWnd3TEFDSWJlcDhDZVJOeGJsZm8xcQ",
-      "pubDate": "Fri, 09 Oct 2026 08:51:43 GMT",
-      "source": "Rystad Energy",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Rystad Energy"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "554c5320aeb9b0fe28aff8e52e3d3ceff5b4da91"
-    },
-    {
-      "id": 31,
-      "title": "Colombia Revives Oil And Gas After Four-Year Renewable Energy Push",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2FKc2dLVUZvbHhzR1pPR2Q2Zzg1NmJPcnB1MkFtam5XbFh3VmQ0Q0kydUtjWERsWEhzWGhhOUdtamM0XzllSWR1amlia29qTHZ1ckNZNWo1UjFtNzV5NnpaTzFmZ18zaXF4cXMwWGhIb1drbGFRbmlVdWdCUHEtRS1oejdFbVZ6M2dYM1VlRQ",
-      "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
-      "source": "Yahoo Finance",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Yahoo Finance"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "638843b10ba24ba81ccf5b47cd16e6514def35f5"
-    },
-    {
-      "id": 32,
-      "title": "Asia eyes energy supply flexibility, shipping alternatives",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSkJWSWxWbXJGS3RBZ0p4ZEdoYUNpWVp6TXJlakJNTjNMVEtiYm5xWDdQWXMtV094X1l6SG5nN05FTGVWbW1OY1A2V2s4NzF4Rm9oYmJQWThQcUVHdi1WWDdXYkdHX2gwYTBoaGhjbGZURDlUbzQ4bXpFc003bWlpb2JGeFJHTzVMNnBJaTZVbi1DM29QWUs4Uk54M3VTZUZZWmd0VzdZNTNmNlBLWG1ZRVZ6cUlwS281aVM3VG9YYXlQcnM5X3FiNlI5eEhHdG8",
-      "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "source": "S&P Global",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "S&P Global"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "e30de1c7f0d0ae83ffa5e6a92fdd0c72067e1234"
-    },
-    {
-      "id": 33,
-      "title": "China’s Support for Russia’s Arctic Energy Buildout Complicated by Sanctions — But Not Prevented",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWNBY1Y2RWNoYjJQaFdCcHRQUjlEVzRSZ0NvQzIzWmlKQ2FLXzRpSXNwTVhyVUtsVlBTZzhBM1pzTVdPMk5LNXJGMGV0TGswSkJhckhmWk9ra2JFRExtZUdlVlhvRVd0WkJxei1SaUVUQXpkdTRTMUtrMDFFMXR3V1htbTAzc1d2RTVPRTNuQlN2dUhjRmZkWWpieEVYR2F4ZVpWMU9qU1VlZFVlcTB4cC1SRGJQTERsTnNZVjktYw",
-      "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
-      "source": "The Foundation for Defense of Democracies",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "The Foundation for Defense of Democracies"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "f9112fcb791df080d194b476e739a1515eab7963"
-    },
-    {
-      "id": 34,
-      "title": "Alaska LNG Shipping Savings Justifies Billions in Investment, Developer Says",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPamlSdVhwWmtLUWlnMlgxby10X0ZkbXltcGNSRWtBai1tY3ZEbWFuSGZJR0dZeUM2OWszZzBPNFUwOF9BUFNKcWozTEJyOUU4aUhaOW9NQVQwYWVUYlNGdGhxZ2d4ZmZpYVJBeGp6RU01WUtVMmxOdC0tNXlmMGFhbWFpXzVCRnY3NmVfRnBxdW96TzdNN19Fc3NJN3ZmOXhDSmtCR0tJQlo",
-      "pubDate": "Mon, 05 Oct 2026 16:13:24 GMT",
-      "source": "EnergyNow",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "EnergyNow"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "ed2c54ff81b9f1781f500cc9449775e9221005e5"
-    },
-    {
-      "id": 35,
-      "title": "Oil Markets on Edge as Houthi Rebels Threaten Shipping in the Middle East",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MeFQyNVhlZUM4ZDhibTI3V2I4MjZlOEhZRWF4Nm1XT3RMNm9yaDVZdy1qaWFQVWVxUDAzcHpQV05qbFpiaURhRnRXT0hwNmQ3LV96R1ZLZ1pDWTROc2NmbGpRLUJvbVhuV0d2NHd4cDNxR2ZUSldwWnZ3",
-      "pubDate": "Sun, 19 Jul 2026 07:00:00 GMT",
-      "source": "The New York Times",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "The New York Times"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "ac20b9e0aceafbc7e917de9a4f1a0fce8eaef648"
-    },
-    {
-      "id": 36,
-      "title": "Cheniere Energy Expands LNG Capacity With CCL Stage 3 Completion",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTkxrQ1RMQmcxMDdocWJtbXM3anl4eU1NNUpJV0VGMzlIaGJqX2QwaEZYTTNveExkUmN6YldCLU1pZUlfNzIwVmRsa3NFaTNNcHhrZ1hnUUctX2pRc2ozY3RSNXltWmdTRURkak0xSnVncFJXTjhHUDBVUm5SNjhwVEJlYUl0c3BkV1RpQ1B0YmFfSnhrUTRQYg",
-      "pubDate": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "source": "Yahoo Finance",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Yahoo Finance"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "56a8e2cf7ccdc041d727dc4a377be20a3f8c1ee0"
-    },
-    {
-      "id": 37,
-      "title": "Energy Transfer’s (ET) Natural Gas Opportunity is Huge. So are the Risks",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkhNWWFWQ0U4OVpERnRVcHJNeHFzV1lZQVY0ZlhNOWt1bzdPTGpROHY2YUNkdWdKUXlyN0docWZxbnU4VEZmVnp6dHBnNktHamVFbWxLT2VoZkZ3NGliQWRDM0ZjRTA5aVRRV2ZYMjBSQTZBNTFfLWJwWkt6Vy1wTm5WQnFEMDIzVmN1TTJEVkk",
-      "pubDate": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "source": "Yahoo Finance",
-      "score": 1.075,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Yahoo Finance"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "b7f806ff0b2979714cf6872efdf747619fe090d6"
-    },
-    {
-      "id": 38,
-      "title": "Buyer lined up for Harbour Energy’s South Andaman PSC stake",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3h2b0E5UmRSdUh3a0xWYVFRMWI4eEMzVkV3RjBCRXczLTFuUGsyQWE0MF9rTS1PMmVFeXZoTUlxNkFCblo0SmM3LU04LXo3eTRvcC02LXhfSWc0dlREZFFsYTV6LWU1VUJtZmMzUXZXWTRaVGtIdjlfa0ZpWTF2d1Fvci1LOGhsTm15S0hRREpZUUZHdHdRTzlEbXJRM0NoWkY3Q3l5aTZtQm9yWWdV",
-      "pubDate": "Sat, 12 Dec 2026 11:37:56 GMT",
-      "source": "Upstream Online",
-      "score": 1,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Upstream Online"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "1ebb53609a8f1c5b2c8ecc29f1377b0b7ce828eb"
-    },
-    {
-      "id": 39,
-      "title": "Argonne Supercomputing Helps Power Energy Models for Nearly All U.S. Buildings",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTnJFWGpWODl4a09wcG0wVmVQXzNjcUtjNHNLcnAzOEpoOEFiVFpsVGY3MndDd3A2ME00dHBvNlZoTHpkOFJnWm1XZG0yT0UzTkJhMTlSMTd5dURQUlI2OHhwODQ0VnFWZFotTG5iNkRCaFFtUnNBRENsVUxZNHZPYXg5OWhCUmVFeGtCanJtZ2dUdTZ5RGVVb0s4QXduRU0",
-      "pubDate": "Fri, 11 Dec 2026 15:39:00 GMT",
-      "source": "Yahoo Finance",
-      "score": 0.85,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Yahoo Finance"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "9c09b98ac04ed23cf55aa718f1876ea9a04caed1"
-    },
-    {
-      "id": 40,
-      "title": "Goldman Flags Risk of $120 Oil If Mideast Ship Attacks Intensify",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejFlOXRuXzNKTTA2SUJmSUt3WUNaLWgwUEpsSm9NSU9ma3gwRFhMeHRVTFhIVnh6eS1iS3NDSDlsODBhOVQ0ajF0LTkwQmFIbVIxd3diSGo3UjZSN0s3bVJQUWhDQ1drb09QbUg2Sk9femNTWkJVUkxYYTkwYTV0SkZxNVdUSnZqeTNuV25jTkgtNjl6azdqaEtOZDQ4eDhDTVg1Mko5dFkzdEpWSHh3VEJGNmg",
-      "pubDate": "Sun, 06 Sep 2026 07:00:00 GMT",
-      "source": "Bloomberg",
-      "score": 0.7188,
-      "clusterSize": 1,
-      "sourceCount": 1,
-      "clusterSources": [
-        "Bloomberg"
-      ],
-      "fetchedAt": "2026-12-12T14:44:41.858Z",
-      "hash": "f90aa5b89138a9fe699867d5e43c9b19de99d503"
     }
   ],
   "trendingSubjects": [
     {
       "keyword": "energy",
-      "mentions": 32,
-      "sourceDiversity": 23,
-      "tractionScore": 24.14,
-      "delta": 6.78,
-      "trend": "up"
-    },
-    {
-      "keyword": "oil",
-      "mentions": 13,
-      "sourceDiversity": 9,
-      "tractionScore": 9.81,
-      "delta": 6.26,
-      "trend": "up"
-    },
-    {
-      "keyword": "shipping",
-      "mentions": 12,
-      "sourceDiversity": 10,
-      "tractionScore": 9.36,
-      "delta": 4.11,
-      "trend": "up"
-    },
-    {
-      "keyword": "sanctions",
-      "mentions": 7,
-      "sourceDiversity": 7,
-      "tractionScore": 5.92,
-      "delta": 3.28,
-      "trend": "up"
+      "mentions": 22,
+      "sourceDiversity": 18,
+      "tractionScore": 17.56,
+      "delta": -6.58,
+      "trend": "down"
     },
     {
       "keyword": "geopolitics",
       "mentions": 7,
       "sourceDiversity": 6,
       "tractionScore": 5.51,
-      "delta": -1.66,
+      "delta": 0,
+      "trend": "flat"
+    },
+    {
+      "keyword": "oil",
+      "mentions": 6,
+      "sourceDiversity": 4,
+      "tractionScore": 4.42,
+      "delta": -5.39,
+      "trend": "down"
+    },
+    {
+      "keyword": "shipping",
+      "mentions": 6,
+      "sourceDiversity": 4,
+      "tractionScore": 4.38,
+      "delta": -4.98,
+      "trend": "down"
+    },
+    {
+      "keyword": "sanctions",
+      "mentions": 5,
+      "sourceDiversity": 5,
+      "tractionScore": 4.19,
+      "delta": -1.73,
+      "trend": "down"
+    },
+    {
+      "keyword": "natural gas",
+      "mentions": 3,
+      "sourceDiversity": 1,
+      "tractionScore": 1.89,
+      "delta": -1.36,
+      "trend": "down"
+    },
+    {
+      "keyword": "energy finance",
+      "mentions": 2,
+      "sourceDiversity": 2,
+      "tractionScore": 1.66,
+      "delta": -0.83,
       "trend": "down"
     },
     {
       "keyword": "LNG",
-      "mentions": 6,
-      "sourceDiversity": 6,
-      "tractionScore": 4.98,
-      "delta": 1.92,
-      "trend": "up"
-    },
-    {
-      "keyword": "natural gas",
-      "mentions": 5,
-      "sourceDiversity": 2,
-      "tractionScore": 3.25,
-      "delta": 1.36,
-      "trend": "up"
-    },
-    {
-      "keyword": "energy finance",
-      "mentions": 3,
-      "sourceDiversity": 3,
-      "tractionScore": 2.49,
-      "delta": 0.83,
-      "trend": "up"
+      "mentions": 1,
+      "sourceDiversity": 1,
+      "tractionScore": 0.83,
+      "delta": -4.15,
+      "trend": "down"
     }
   ]
 }
